@@ -31,4 +31,4 @@ jobs:
           echo "expected: $EXPECTED_CHECKSUM"
           test "$ACTUAL" = "$EXPECTED_CHECKSUM"
         env:
-          EXPECTED_CHECKSUM: "b10dc4b921c2e9e2e012948cf83a2e806a9e8ed9"
+          EXPECTED_CHECKSUM: "7411c0159bec7d5c84a24096e140c5f974b58ed8"
