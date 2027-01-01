@@ -16,7 +16,7 @@
     "new-article": "node --experimental-strip-types scripts/new-article.ts"
   },
   "dependencies": {
-    "@fontsource/m-plus-rounded-1c": "^5.0.0",
+    "@fontsource/m-plus-rounded-1c": "^6.0.0",
     "astro": "^6.0.0",
     "the-new-css-reset": "^1.11.1"
   },
